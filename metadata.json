@@ -1,0 +1,6 @@
+{
+  "name": "YK FITNESS",
+  "description": "Premium personal training and online coaching by Yash Kanojiya. Build the body you deserve with high-performance dark luxury athletic coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
